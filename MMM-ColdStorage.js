@@ -1,5 +1,5 @@
 
-Module.register("MMM-Template", {
+Module.register("MMM-ColdStorage", {
 
   defaults: {
     exampleContent: ""
@@ -39,7 +39,7 @@ Module.register("MMM-Template", {
   },
 
   updateGraph() {
-    this.sendSocketNotification("GET_RANDOM_TEXT", { ids: [10234, 6173], config: this.config })
+    this.sendSocketNotification("GET_CHART_DATA", { ids: [10234, 6173], config: this.config })
   },
 
   getDom() {

@@ -25,7 +25,7 @@ from(bucket: "Cold_Storage")
 module.exports = NodeHelper.create({
   async socketNotificationReceived(notification, payload) {
     console.log("Getting data.");
-    if (notification === "GET_RANDOM_TEXT") {
+    if (notification === "GET_CHART_DATA") {
       var data0 = await this.queryApi.collectRows(query(payload.ids[0]));
       var data1 = await this.queryApi.collectRows(query(payload.ids[1]));
       var data3 = await this.queryApi.collectRows(query2(70));
